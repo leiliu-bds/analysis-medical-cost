@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-14T16:38:09Z",
+  "_captured_run_id": "r_7f0d73830dd144b791c65d52262c67fe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC NLMIXED completed.",
+    "NOTE: Read 100 rows from h201."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

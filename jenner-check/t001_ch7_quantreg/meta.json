@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ch7_quantreg",
+  "source_file": "chapter7/chapter7_procquantreg.sas",
+  "source_blob_sha": "6c50a72b9eab1ce53a664173a9c493e1c5469724",
+  "source_commit": "317ba573ab416864b0d56415fffe5299f1af4b58",
+  "notes": "chapter7 PROC QUANTREG quantile regression of TOTEXP17 on 25 covariates (5 quantiles, RESAMPLING CIs), preceded by the chapter's PROC PRINT/MEANS/UNIVARIATE descriptives. Source h201 substituted with a seeded synthetic MEPS extract via autoexec."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ch2_lognormal_nlmixed",
+  "source_file": "chapter2/chapter2_log-normal.sas",
+  "source_blob_sha": "7a721f9bdc7b47028b63016473fabc3fb422d3cf",
+  "source_commit": "317ba573ab416864b0d56415fffe5299f1af4b58",
+  "notes": "chapter2 log-normal PROC NLMIXED with the author's custom heteroscedastic log-normal general() log-likelihood and marginal-effect ESTIMATE statements. Covariate set trimmed to a representative subset; source h201 substituted via autoexec."
+}

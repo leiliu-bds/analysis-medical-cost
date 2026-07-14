@@ -1,0 +1,35 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA h201
+
+
+NOTE: Wrote h201 (100 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA meps_chapter7
+
+
+NOTE: Read 100 rows from h201.
+NOTE: Wrote meps_chapter7 (72 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=meps_chapter7
+
+NOTE: PROC PRINT completed: 10 observations printed, 50 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC UNIVARIATE
+NOTE: DATA positive
+
+
+NOTE: Read 65 rows from meps_chapter7.
+NOTE: Wrote positive (65 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC QUANTREG data=positive
+
+NOTE: PROC QUANTREG completed.
