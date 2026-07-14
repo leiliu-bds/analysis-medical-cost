@@ -1,0 +1,55 @@
+                                  Generalized Gamma distribution on positive-cost data
+
+
+                         The NLMIXED Procedure
+                         PROC NLMIXED
+
+    Alpha= 0.0500
+
+                           Specifications
+
+    Dependent Variable             TOTEXP17
+    Distribution for Dependent Variable General
+    Random Effects                 None
+    Distribution for Random Effects None
+    Subject Variable               None
+    Optimization Technique         
+    Integration Method             Gauss-Hermite
+
+                             Dimensions
+
+    Observations Used                        65
+    Subjects                                 1
+    Max Obs Per Subject                      65
+    Parameters                               13
+    Quadrature Points                        
+
+                          Fit Statistics
+
+    Description                                     Value
+    ---------------------------------------- ------------
+    -2 Log Likelihood                              1071.5
+    AIC (smaller is better)                        1097.5
+    AICC (smaller is better)                       1104.6
+    BIC (smaller is better)                        1125.7
+
+                       Parameter Estimates
+
+  Parameter        Estimate       StdErr       DF   tValue        Probt        Alpha
+  ----------     ----------   ----------   ------   ------   ----------   ----------
+  b0                 6.7967       0.4193        1    16.21       0.0392         0.05
+  b1_hibp            0.4953       0.3747        1     1.32       0.4123         0.05
+  b1_diab           -0.3553       0.3602        1    -0.99       0.5043         0.05
+  b1_cancer          0.0497       0.3449        1     0.14       0.9089         0.05
+  b2                -0.3614       0.3640        1    -0.99       0.5023         0.05
+  b6                 0.7600       0.5626        1     1.35       0.4057         0.05
+  d0                 0.8555       0.3196        1     2.68       0.2276         0.05
+  d1_hibp           -0.5571       0.4780        1    -1.17       0.4515         0.05
+  d1_diab           -0.0000       0.4769        1    -0.00       1.0000         0.05
+  d1_cancer         -0.7236       0.4295        1    -1.68       0.3410         0.05
+  d2                -0.0481       0.4521        1    -0.11       0.9325         0.05
+  d6                -0.9624       1.2318        1    -0.78       0.5778         0.05
+  k                  0.1605       0.3598        1     0.45       0.7329         0.05
+
+    Convergence criterion (GCONV=1E-8) satisfied.
+

@@ -1,0 +1,62 @@
+                                     Log Normal distribution on positive-cost data
+
+
+                         The NLMIXED Procedure
+                         PROC NLMIXED
+
+    Alpha= 0.0500
+
+                           Specifications
+
+    Dependent Variable             TOTEXP17
+    Distribution for Dependent Variable General
+    Random Effects                 None
+    Distribution for Random Effects None
+    Subject Variable               None
+    Optimization Technique         
+    Integration Method             Gauss-Hermite
+
+                             Dimensions
+
+    Observations Used                        65
+    Subjects                                 1
+    Max Obs Per Subject                      65
+    Parameters                               12
+    Quadrature Points                        
+
+                          Fit Statistics
+
+    Description                                     Value
+    ---------------------------------------- ------------
+    -2 Log Likelihood                                -0.0
+    AIC (smaller is better)                          24.0
+    AICC (smaller is better)                         30.0
+    BIC (smaller is better)                          50.1
+
+                       Parameter Estimates
+
+  Parameter        Estimate       StdErr       DF   tValue        Probt        Alpha
+  ----------     ----------   ----------   ------   ------   ----------   ----------
+  b0                 6.8363       0.0000        1                               0.05
+  b1_hibp            0.1513       0.0000        1                               0.05
+  b1_diab            0.5711       0.0000        1                               0.05
+  b1_cancer          0.3390       0.0000        1                               0.05
+  b2                -0.2548       0.0000        1                               0.05
+  b6                 2.1109       0.0000        1                               0.05
+  d0                 0.0000       0.0000        1                               0.05
+  d1_hibp            0.0000       0.0000        1                               0.05
+  d1_diab            0.0000       0.0000        1                               0.05
+  d1_cancer          0.0000       0.0000        1                               0.05
+  d2                 0.0000       0.0000        1                               0.05
+  d6                 0.0000       0.0000        1                               0.05
+
+    Convergence criterion (GCONV=1E-8) satisfied.
+
+                      Additional Estimates
+
+  marginal effect-HIBP     250.7391       0.0000
+  marginal effect-DIAB    1182.2942       0.0000
+  marginal effect-CANCER     619.4479       0.0000
+  marginal effect-MALE    -345.2702       0.0000
+  marginal effect-IPDIS   11137.6102       0.0000
+

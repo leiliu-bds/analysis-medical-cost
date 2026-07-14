@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ch2_boxcox_nlmixed",
+  "source_file": "chapter2/chapter2_box-cox.sas",
+  "source_blob_sha": "0f1d0a93e44d50a3ae69cad5263ac0e61bdfe656",
+  "source_commit": "317ba573ab416864b0d56415fffe5299f1af4b58",
+  "notes": "chapter2 Box-Cox PROC NLMIXED with the author's exact Box-Cox general() log-likelihood (power transform + heteroscedastic scale). Covariate set trimmed to a representative subset; source h201 substituted via autoexec."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ch2_gengamma_nlmixed",
+  "source_file": "chapter2/chapter2_generalized-gamma.sas",
+  "source_blob_sha": "50ebc3acf78b66eba6539b593290549d129fa3ee",
+  "source_commit": "317ba573ab416864b0d56415fffe5299f1af4b58",
+  "notes": "chapter2 generalized-gamma PROC NLMIXED with the author's exact generalized-gamma general() log-likelihood (lgamma, sign). Covariate set trimmed to a representative subset; source h201 substituted via autoexec."
+}

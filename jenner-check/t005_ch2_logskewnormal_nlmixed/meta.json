@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_ch2_logskewnormal_nlmixed",
+  "source_file": "chapter2/chapter2_log-skew-normal.sas",
+  "source_blob_sha": "d8176bd6508b6b87db7c396b6dfe1858d3fa363a",
+  "source_commit": "317ba573ab416864b0d56415fffe5299f1af4b58",
+  "notes": "chapter2 log-skew-normal PROC NLMIXED with the author's exact log-skew-normal general() log-likelihood (CDF NORMAL skew term). Covariate set trimmed to a representative subset; source h201 substituted via autoexec."
+}
